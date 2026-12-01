@@ -1,6 +1,6 @@
 {
-  "built_utc": "2026-12-01 21:09 UTC",
-  "companies": 612,
+  "built_utc": "2026-12-01 21:26 UTC",
+  "companies": 1000,
   "min_market_cap": 2000000000.0,
   "source": "Yahoo Finance via yfinance (ticker list: NASDAQ NYSE screener)",
   "price_start": "2025-10-02",
